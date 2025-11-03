@@ -1,0 +1,148 @@
+.about-page {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    overflow-y: auto;
+    box-sizing: border-box;
+    p {
+        font-size: 14px;
+        line-height: 17px;
+    }
+
+    section {
+        padding: 20px;
+        @media (min-width: 859px) {
+            padding: 87px 60px 40px 60px;
+        }
+        > div {
+            width: 50%;
+            padding: 0px 20px;
+        }
+    }
+    .about-dark-header {
+        background-color: #1c4d5e;
+        color: white;
+        box-sizing: border-box;
+        .about-header-full {
+            width: 100%;
+        }
+        h2 {
+            font-weight: 300;
+            font-size: 40px;
+            color: #ffbb00;
+            margin-bottom: 40px;
+            line-height: 40px;
+        }
+        h3 {
+            font-weight: 700;
+            text-transform: uppercase;
+            margin-bottom: 20px;
+        }
+        .content {
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+            > div {
+                width: 100%;
+            }
+            @media (min-width: 859px) {
+                flex-direction: row;
+                > div {
+                    width: 50%;
+                }
+            }
+            justify-content: space-between;
+            > p:first-child {
+                font-weight: 700;
+            }
+        }
+    }
+    .about-section-two-up {
+        &.dark {
+            color: white;
+            background-color: #071b28;
+            p {
+                color: white;
+            }
+        }
+    }
+
+    .about-section-two-up {
+        &.teal {
+            background-color: #009aa6;
+            color: white;
+            h3 {
+                color: white;
+            }
+            p {
+                color: white;
+            }
+        }
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        > div {
+            width: 100%;
+        }
+        @media (min-width: 859px) {
+            flex-direction: row;
+            > div {
+                width: 50%;
+            }
+        }
+        padding-top: 50px;
+        align-items: center;
+        h3 {
+            font-size: 32px;
+            font-weight: 300;
+            color: #00acee;
+            margin-bottom: 40px;
+            font-family: lato;
+            line-height: 32px;
+        }
+        p {
+            color: #152935;
+        }
+        .center {
+            margin-bottom: 20px;
+            text-align: center;
+            img {
+                width: 100%;
+                max-width: 300px;
+                padding: 20px;
+            }
+            svg {
+                width: 200px;
+                height: 200px;
+            }
+        }
+    }
+    h1 {
+        font-size: 2rem;
+        margin-bottom: 20px;
+    }
+    section section {
+        padding: 0px 0px 0px 20px;
+        p {
+            padding: 0px 0px 0px 20px;
+        }
+    }
+    .social {
+        a {
+            color: white;
+        }
+        ul {
+            font-size: 50px;
+            display: flex;
+            flex-direction: row;
+            margin-bottom: 20px;
+
+            @media (min-width: 859px) {
+                flex-direction: column;
+                margin-bottom: 0px;
+            }
+            justify-content: space-between;
+            align-items: center;
+        }
+    }
+}

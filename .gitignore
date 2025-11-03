@@ -1,0 +1,50 @@
+.eslintcache
+.DS_Store
+.ipynb_checkpoints
+*.swp
+*.swo
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+*.cert
+
+# Credentials
+*credentials*
+*secrets*
+*password*
+*token*
+*.ppk
+
+# Build outputs
+yarn-error.log
+build/
+node_modules/
+packages/server/model
+dist/
+
+# Logs
+*.log
+server.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Backup files
+*.backup
+*.bak
+*.old
+*.debug
