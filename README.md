@@ -8,7 +8,7 @@ At the moment, Scout only provides access to open data portals made accessible v
 
 [Try it out here](https://scoutopendata.com/).
 
-As of November 2025, Scout is maintained by [BetaNYC](https://betanyc.org/), a civic tech nonprofit organization.
+As of November 2025, Scout is maintained by [BetaNYC](https://beta.nyc), a civic tech nonprofit organization.
 
 ## Table of Contents
 
